@@ -10,7 +10,7 @@ Features
 - Real-time expression construction
 - Serial communication between computer and Arduino Uno
 - LCD display output for both the expression and the result
-- 
+  
 How It Works
 1) A camera captures hand gestures in real time.
 2) The trained model processes the input to by counting the number of fingers (numeric input)
